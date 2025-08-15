@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rádio Habblive — Player Externo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <meta name="description" content="Player externo da Rádio Habblive. Ouça ao vivo, veja locutor, programação e ouvintes em tempo real." />
+</head>
+<body>
+  <main class="wrap">
+    <header class="brand">
+      <img src="./logo.svg" alt="Rádio Habblive" class="logo" />
+      <div class="titles">
+        <h1>Rádio Habblive</h1>
+        <p class="tag">Estamos com você 24/7 — sintonize!</p>
+      </div>
+    </header>
+
+    <section class="now">
+      <div class="now-row">
+        <div class="stat">
+          <span class="label">Locutor</span>
+          <span id="dj" class="value">—</span>
+        </div>
+        <div class="stat">
+          <span class="label">Programação</span>
+          <span id="program" class="value">—</span>
+        </div>
+        <div class="stat">
+          <span class="label">Ouvintes</span>
+          <span id="listeners" class="value">0</span>
+        </div>
+      </div>
+
+      <div class="player">
+        <button id="playBtn" class="play">
+          <span class="icon" aria-hidden>▶</span>
+          <span class="txt">Tocar</span>
+        </button>
+        <div class="hint">Clique para iniciar o áudio</div>
+        <audio id="audio" preload="none" crossorigin="anonymous"></audio>
+      </div>
+      <div id="err" class="err"></div>
+    </section>
+
+    <footer class="links">
+      <a class="btn" href="https://habblive.in" target="_blank" rel="noopener">Entrar no Habblive</a>
+      <a class="btn ghost" href="https://discord.gg" target="_blank" rel="noopener">Discord</a>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
